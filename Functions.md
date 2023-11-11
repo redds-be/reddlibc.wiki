@@ -12,6 +12,8 @@ char *inputstr(char *askStr, int strSize, char *lengthError, int acceptNull, cha
 
 Get a string (char *) input from the user.
 
+**Return value**: A `char` pointer. ⚠️ Make sure to `free()` this return value.
+
 **askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
 
 **strSize**: An int to set the max size of the input. (If 0, default to 1024)
@@ -32,6 +34,7 @@ char inputchar(char *askStr)
 
 Get a char input from the user.
 
+**Return value**: A `char`.
 
 **askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
 
@@ -46,6 +49,8 @@ int inputint(char *askStr, int intSize, char *lengthError, int acceptNull, char 
 Get an int input from the user.
 
 ⚠️ Maximum size of an int input is 9 bytes.
+
+**Return value**: An `int`.
 
 **askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
 
@@ -69,6 +74,8 @@ Get a double input from the user.
 
 ⚠️ Maximum size of a double input is 9 bytes.
 
+**Return value**: A `double`.
+
 **askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
 
 **dblSize**: An int to set the max size of the input. (If 0 or > 9, default to 9)
@@ -90,6 +97,8 @@ float inputfloat(char *askStr, int floatSize, char *lengthError, int acceptNull,
 Get a float input from the user.
 
 ⚠️ Maximum size of a float input is 9 bytes.
+
+**Return value**: A `float`.
 
 **askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
 
@@ -114,6 +123,8 @@ Get a long input from the user.
 
 ⚠️ Maximum size of a long input is 9 bytes.
 
+**Return value**: A `long`.
+
 **askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
 
 **longSize**: An int to set the max size of the input. (If 0 or > 9, default to 9)
@@ -136,6 +147,8 @@ char *cleanstr(char *strToClean);
 
 Clean a string by removing \r and \n at the end of the string.
 
+**Return value**: A `char` pointer.
+
 **strToClean**: The string that will be cleaned.
 
 **`lowerstr()`**
@@ -147,6 +160,8 @@ char *lowerstr(char *str);
 ```
 
 Convert upper-case string to lower-case string.
+
+**Return value**: A `char` pointer.
 
 **str**: The string that will be converted.
 
@@ -160,6 +175,8 @@ char *upperstr(char *str);
 
 Convert lower-case string to upper-case string.
 
+**Return value**: A `char` pointer.
+
 **str**: The string that will be converted.
 
 ## `rlibchar.h`
@@ -169,10 +186,12 @@ Convert lower-case string to upper-case string.
 Definition:
 
 ```C
-char *lowerchar(char *character);
+char lowerchar(char character);
 ```
 
 Convert upper-case char to lower-case char.
+
+**Return value**: A `char`.
 
 **character**: The character that will be converted.
 
@@ -181,10 +200,12 @@ Convert upper-case char to lower-case char.
 Definition:
 
 ```C
-char *upperchar(char *character);
+char upperchar(char character);
 ```
 
 Convert lower-case char to upper-case char.
+
+**Return value**: A `char`.
 
 **character**: The character that will be converted.
 
