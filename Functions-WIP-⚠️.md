@@ -1,0 +1,125 @@
+This page explains roughly how the functions works.
+
+## `rlibinput.h`
+
+**`inputstr()`**
+
+Definition:
+
+```C
+char *inputstr(char *askStr, int strSize, char *lengthError, int acceptNull, char *nullError)
+```
+
+Get a string (char *) input from the user.
+
+**askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
+
+**strSize**: An int to set the max size of the input. (If 0, default to 1024)
+
+**lengthError**: A string used to tell the user length of the input is invalid. (If "", it will default to : "The length of the input is invalid.")
+
+**acceptNull**: A boolean (0 or 1) used to accept a empty input as a valid input. (0 = accept empty string, 1 = error if the string is empty, if neither 0 or 1, it will default to 0)
+
+**nullError**: A string used to inform the user that the input is invalid if acceptNull = 1 and the input is empty. (If "", it will default to "The input is invalid.")
+
+**`inputchar()`**
+
+Definition:
+
+```C
+char inputchar(char *askStr)
+```
+
+Get a char input from the user.
+
+
+**askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
+
+**`inputint()`**
+
+Definition:
+
+```C
+int inputint(char *askStr, int intSize, char *lengthError, int acceptNull, char *nullError)
+```
+
+Get an int input from the user
+
+⚠️ Maximum size of an int input is 9 characters
+
+**askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
+
+**intSize**: An int to set the max size of the input. (If 0 or > 9, default to 9)
+
+**lengthError**: A string used to tell the user length of the input is invalid. (If "", it will default to : "The length of the input is invalid.")
+
+**acceptNull**: A boolean (0 or 1) used to accept a empty input as a valid input. (0 = accept empty string, 1 = error if the string is empty, if neither 0 or 1, it will default to 0)
+
+**nullError**: A string used to inform the user that the input is invalid if acceptNull = 1 and the input is empty. (If "", it will default to "The input is invalid.")
+
+**`inputdbl()`**
+
+Definition:
+
+```C
+double inputdbl(char *askStr, int dblSize, char *lengthError, int acceptNull, char *nullError)
+```
+
+Get a double input from the user
+
+⚠️ Maximum size of a double input is 9 characters
+
+**askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
+
+**dblSize**: An int to set the max size of the input. (If 0 or > 9, default to 9)
+
+**lengthError**: A string used to tell the user length of the input is invalid. (If "", it will default to : "The length of the input is invalid.")
+
+**acceptNull**: A boolean (0 or 1) used to accept a empty input as a valid input. (0 = accept empty string, 1 = error if the string is empty, if neither 0 or 1, it will default to 0)
+
+**nullError**: A string used to inform the user that the input is invalid if acceptNull = 1 and the input is empty. (If "", it will default to "The input is invalid.")
+
+**`inputfloat()`**
+
+Definition:
+
+```C
+float inputfloat(char *askStr, int floatSize, char *lengthError, int acceptNull, char *nullError)
+```
+
+Get a float input from the user
+
+⚠️ Maximum size of a float input is 9 characters
+
+**askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
+
+**floatSize**: An int to set the max size of the input. (If 0 or > 9, default to 9)
+
+**lengthError**: A string used to tell the user length of the input is invalid. (If "", it will default to : "The length of the input is invalid.")
+
+**acceptNull**: A boolean (0 or 1) used to accept a empty input as a valid input. (0 = accept empty string, 1 = error if the string is empty, if neither 0 or 1, it will default to 0)
+
+**nullError**: A string used to inform the user that the input is invalid if acceptNull = 1 and the input is empty. (If "", it will default to "The input is invalid.")
+
+
+**`inputlong()`**
+
+Definition:
+
+```C
+long inputlong(char *askStr, int longSize, char *lengthError, int acceptNull, char *nullError)
+```
+
+Get a long input from the user
+
+⚠️ Maximum size of a long input is 9 characters
+
+**askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
+
+**longSize**: An int to set the max size of the input. (If 0 or > 9, default to 9)
+
+**lengthError**: A string used to tell the user length of the input is invalid. (If "", it will default to : "The length of the input is invalid.")
+
+**acceptNull**: A boolean (0 or 1) used to accept a empty input as a valid input. (0 = accept empty string, 1 = error if the string is empty, if neither 0 or 1, it will default to 0)
+
+**nullError**: A string used to inform the user that the input is invalid if acceptNull = 1 and the input is empty. (If "", it will default to "The input is invalid.")
