@@ -1,3 +1,10 @@
+Clone this git repository and `cd` inside it:
+
+```console
+user@host:tmp$ git clone https://github.com/redds-be/reddlibc.git
+user@host:tmp$ cd reddlibc/
+```
+
 ### Makefile
 
 *You must have `make, gcc, binutils` installed to follow this step.*
