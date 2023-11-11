@@ -161,3 +161,29 @@ char *upperstr(char *str);
 Convert lower-case string to upper-case string
 
 **str**: The string that will be converted.
+
+## `rlibchar.h`
+
+**`lowerchar()`**
+
+Definition:
+
+```C
+char *lowerchar(char *character);
+```
+
+Convert upper-case char to lower-case char
+
+**character**: The character that will be converted.
+
+**`upperchar()`**
+
+Definition:
+
+```C
+char *upperchar(char *character);
+```
+
+Convert lower-case char to upper-case char
+
+**character**: The character that will be converted.
