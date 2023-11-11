@@ -1,5 +1,3 @@
-## Installing
-
 ### Makefile
 
 *You must have `make` installed to follow this step.*
