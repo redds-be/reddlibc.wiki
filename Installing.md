@@ -1,3 +1,5 @@
+**You must compile the code into a static library before continuing further.**
+
 ### Makefile
 
 *You must have `make` installed to follow this step.*
