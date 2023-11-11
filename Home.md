@@ -18,9 +18,9 @@ reddlibc is a static C library used for my convenience.
 
 ## Usage
 
-* Basic usage in your C program
-   * Including
-   * Compiling
+* [Basic usage in your C program](https://github.com/redds-be/reddlibc/wiki/Basic-Usage)
+   * [Compiling](https://github.com/redds-be/reddlibc/wiki/Basic-Usage#compiling)
+   * [Including](https://github.com/redds-be/reddlibc/wiki/Basic-Usage#including)
 
 ***
 
