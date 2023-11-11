@@ -7,7 +7,7 @@ This page explains roughly how the functions works.
 Definition:
 
 ```C
-char *inputstr(char *askStr, int strSize, char *lengthError, int acceptNull, char *nullError)
+char *inputstr(char *askStr, int strSize, char *lengthError, int acceptNull, char *nullError);
 ```
 
 Get a string (char *) input from the user.
@@ -40,7 +40,7 @@ Get a char input from the user.
 Definition:
 
 ```C
-int inputint(char *askStr, int intSize, char *lengthError, int acceptNull, char *nullError)
+int inputint(char *askStr, int intSize, char *lengthError, int acceptNull, char *nullError);
 ```
 
 Get an int input from the user
@@ -62,7 +62,7 @@ Get an int input from the user
 Definition:
 
 ```C
-double inputdbl(char *askStr, int dblSize, char *lengthError, int acceptNull, char *nullError)
+double inputdbl(char *askStr, int dblSize, char *lengthError, int acceptNull, char *nullError);
 ```
 
 Get a double input from the user
@@ -84,7 +84,7 @@ Get a double input from the user
 Definition:
 
 ```C
-float inputfloat(char *askStr, int floatSize, char *lengthError, int acceptNull, char *nullError)
+float inputfloat(char *askStr, int floatSize, char *lengthError, int acceptNull, char *nullError);
 ```
 
 Get a float input from the user
@@ -107,7 +107,7 @@ Get a float input from the user
 Definition:
 
 ```C
-long inputlong(char *askStr, int longSize, char *lengthError, int acceptNull, char *nullError)
+long inputlong(char *askStr, int longSize, char *lengthError, int acceptNull, char *nullError);
 ```
 
 Get a long input from the user
@@ -123,3 +123,41 @@ Get a long input from the user
 **acceptNull**: A boolean (0 or 1) used to accept a empty input as a valid input. (0 = accept empty string, 1 = error if the string is empty, if neither 0 or 1, it will default to 0)
 
 **nullError**: A string used to inform the user that the input is invalid if acceptNull = 1 and the input is empty. (If "", it will default to "The input is invalid.")
+
+## `rlibstr.h`
+
+**`cleanstr()`**
+
+Definition:
+
+```C
+char *cleanstr(char *strToClean);
+```
+
+Clean a string by removing \r and \n at the end of the string
+
+**strToClean**: The string that will be cleaned.
+
+**`lowerstr()`**
+
+Definition:
+
+```C
+char *lowerstr(char *str);
+```
+
+Convert upper-case string to lower-case string
+
+**str**: The string that will be converted.
+
+**`upperstr()`**
+
+Definition:
+
+```C
+char *upperstr(char *str);
+```
+
+Convert lower-case string to upper-case string
+
+**str**: The string that will be converted.
