@@ -4,6 +4,8 @@ reddlibc is a static C library used for my convenience.
 
 ## Index
 
+[Compiling](https://github.com/redds-be/reddlibc/wiki/Compiling)
+
 [Installing](https://github.com/redds-be/reddlibc/wiki/Installing)
 
 ***
