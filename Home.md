@@ -4,11 +4,17 @@ reddlibc is a static C library used for my convenience.
 
 ## Index
 
-[Compiling](https://github.com/redds-be/reddlibc/wiki/Compiling)
+* [Compiling](https://github.com/redds-be/reddlibc/wiki/Compiling)
+   * [Makefile](https://github.com/redds-be/reddlibc/wiki/Compiling#makefile)
+   * [Manually](https://github.com/redds-be/reddlibc/wiki/Compiling#manually)
 
-[Installing](https://github.com/redds-be/reddlibc/wiki/Installing)
+* [Installing](https://github.com/redds-be/reddlibc/wiki/Installing)
+   * [Makefile](https://github.com/redds-be/reddlibc/wiki/Installing#makefile)
+   * [Manually](https://github.com/redds-be/reddlibc/wiki/Installing#manually)
 
-[Uninstalling](https://github.com/redds-be/reddlibc/wiki/Uninstalling)
+* [Uninstalling](https://github.com/redds-be/reddlibc/wiki/Uninstalling)
+   * [Makefile](https://github.com/redds-be/reddlibc/wiki/Uninstalling#makefile)
+   * [Manually](https://github.com/redds-be/reddlibc/wiki/Uninstalling#manually)
 
 ***
 
