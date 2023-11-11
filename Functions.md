@@ -43,9 +43,9 @@ Definition:
 int inputint(char *askStr, int intSize, char *lengthError, int acceptNull, char *nullError);
 ```
 
-Get an int input from the user
+Get an int input from the user.
 
-⚠️ Maximum size of an int input is 9 characters
+⚠️ Maximum size of an int input is 9 bytes.
 
 **askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
 
@@ -65,9 +65,9 @@ Definition:
 double inputdbl(char *askStr, int dblSize, char *lengthError, int acceptNull, char *nullError);
 ```
 
-Get a double input from the user
+Get a double input from the user.
 
-⚠️ Maximum size of a double input is 9 characters
+⚠️ Maximum size of a double input is 9 bytes.
 
 **askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
 
@@ -87,9 +87,9 @@ Definition:
 float inputfloat(char *askStr, int floatSize, char *lengthError, int acceptNull, char *nullError);
 ```
 
-Get a float input from the user
+Get a float input from the user.
 
-⚠️ Maximum size of a float input is 9 characters
+⚠️ Maximum size of a float input is 9 bytes.
 
 **askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
 
@@ -110,9 +110,9 @@ Definition:
 long inputlong(char *askStr, int longSize, char *lengthError, int acceptNull, char *nullError);
 ```
 
-Get a long input from the user
+Get a long input from the user.
 
-⚠️ Maximum size of a long input is 9 characters
+⚠️ Maximum size of a long input is 9 bytes.
 
 **askStr**: A string used to prompt the user. Can be "" if you don't want to use it.
 
@@ -134,7 +134,7 @@ Definition:
 char *cleanstr(char *strToClean);
 ```
 
-Clean a string by removing \r and \n at the end of the string
+Clean a string by removing \r and \n at the end of the string.
 
 **strToClean**: The string that will be cleaned.
 
@@ -146,7 +146,7 @@ Definition:
 char *lowerstr(char *str);
 ```
 
-Convert upper-case string to lower-case string
+Convert upper-case string to lower-case string.
 
 **str**: The string that will be converted.
 
@@ -158,7 +158,7 @@ Definition:
 char *upperstr(char *str);
 ```
 
-Convert lower-case string to upper-case string
+Convert lower-case string to upper-case string.
 
 **str**: The string that will be converted.
 
@@ -172,7 +172,7 @@ Definition:
 char *lowerchar(char *character);
 ```
 
-Convert upper-case char to lower-case char
+Convert upper-case char to lower-case char.
 
 **character**: The character that will be converted.
 
@@ -184,6 +184,31 @@ Definition:
 char *upperchar(char *character);
 ```
 
-Convert lower-case char to upper-case char
+Convert lower-case char to upper-case char.
 
 **character**: The character that will be converted.
+
+## `rlibstdio.h`
+
+Definition:
+
+```C
+void clearstdin(void);
+```
+
+Clear stdin.
+
+## `rlibint.h`
+
+Definition:
+
+```C
+void intobinary(unsigned int nbr, unsigned int length);
+```
+Convert an int into binary and prints it.
+
+⚠️ Maximum size of the output is 30 bytes.
+
+**nbr**: An int to convert to binary.
+
+**length**: The max length of the binary number that will be printed. (If > 30, it will default to 30)
