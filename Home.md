@@ -2,7 +2,7 @@ reddlibc is a static C library used for my convenience.
 
 ***
 
-## Index
+## Installing/Uninstalling
 
 * [Compiling](https://github.com/redds-be/reddlibc/wiki/Compiling)
    * [Makefile](https://github.com/redds-be/reddlibc/wiki/Compiling#makefile)
@@ -15,6 +15,12 @@ reddlibc is a static C library used for my convenience.
 * [Uninstalling](https://github.com/redds-be/reddlibc/wiki/Uninstalling)
    * [Makefile](https://github.com/redds-be/reddlibc/wiki/Uninstalling#makefile)
    * [Manually](https://github.com/redds-be/reddlibc/wiki/Uninstalling#manually)
+
+## Usage
+
+* Basic usage in your C program
+   * Including
+   * Compiling
 
 ***
 
