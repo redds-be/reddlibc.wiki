@@ -1,4 +1,4 @@
-**You must [compiled](https://github.com/redds-be/reddlibc/wiki/Compiling) the code into a static library before continuing further.**
+**You must have [compiled](https://github.com/redds-be/reddlibc/wiki/Compiling) the code into a static library before continuing further.**
 
 ### Makefile
 
